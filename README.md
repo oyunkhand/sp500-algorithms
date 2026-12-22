@@ -94,3 +94,7 @@ Save it as a file in `algorithms/` and score it. Row `t` may use data up to the 
 - Company accounts, derived from SEC filings: [loosygoosie/sec-dataset](https://github.com/loosygoosie/sec-dataset)
 
 The data are downloaded from these sources and not included here.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The downloaded data keep the terms of their own sources.
